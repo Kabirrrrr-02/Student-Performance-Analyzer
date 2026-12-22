@@ -1,5 +1,3 @@
-# Student-Performance-Analyzer
-A C++ based Student Performance Analyzer with CSV data storage, performance analytics, and an Excel dashboard.
 # Student Performance Analyzer
 
 A C++-based Student Performance Analyzer that manages student records, calculates academic performance, and generates an Excel dashboard for data visualization.
